@@ -10,6 +10,8 @@ Bienvenido a la wiki del Equipo1  - MISW-4104
 
 ### [Prototipo consolidado de la aplicación](Prototipo_consolidado)
 
+### [Retrospectiva DAKI iteración 1](Retrospectiva_DAKI)
+
 ### [Lanzamiento de la iteración 2](Lanzamiento_iteración_2)
 
 
