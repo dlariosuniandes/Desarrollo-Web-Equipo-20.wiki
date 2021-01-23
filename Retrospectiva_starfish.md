@@ -1,9 +1,9 @@
 ### Retrospectiva integrante 1
 
 Dejar de hacer:
-*
-*
-*
+-
+-
+-
 
 Empezar a hacer:
 *
