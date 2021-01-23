@@ -8,6 +8,8 @@ Bienvenido a la wiki del Equipo1  - MISW-4104
 
 ### [Prototipos individuales de la aplicación](Prototipos_individuales)
 
+### [Prototipo consolidado de la aplicación](Prototipo_consolidado)
+
 ### [Lanzamiento de la iteración 2](Lanzamiento_iteración_2)
 
 
