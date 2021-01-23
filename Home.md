@@ -14,4 +14,6 @@ Bienvenido a la wiki del Equipo1  - MISW-4104
 
 ### [Lanzamiento de la iteración 2](Lanzamiento_iteración_2)
 
+### [Retrospectiva estrella de mar iteración 2](Retrospectiva_starfish)
+
 
