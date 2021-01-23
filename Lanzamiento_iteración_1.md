@@ -6,7 +6,7 @@
 
 ## Conformación equipo
 
-| Apellidos | Nombres   | email uniandes           | Usuario github | Líder? |
+| Apellidos | Nombres   | email uniandes           | Usuario github | ¿Líder? |
 | --------- | --------- | ------------------------ | -------------- | ------ |
 |     |      |  |         |    |
 |    |  |  |        |     |
