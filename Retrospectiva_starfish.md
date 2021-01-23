@@ -1,26 +1,26 @@
 ### Retrospectiva integrante 1
 
-Dejar de hacer:
+#### Dejar de hacer:
 -
 -
 -
 
-Empezar a hacer:
+#### Empezar a hacer:
 -
 -
 -
 
-Hacer más de:
+#### Hacer más de:
 -
 -
 -
  
-Hacer menos de:
+#### Hacer menos de:
 -
 -
 -
 
-Seguir haciendo:
+#### Seguir haciendo:
 -
 -
 -
