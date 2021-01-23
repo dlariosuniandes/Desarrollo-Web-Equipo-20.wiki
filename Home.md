@@ -6,6 +6,8 @@ Bienvenido a la wiki del Equipo1  - MISW-4104
 
 ### [Historias de usuario](Historias_de_usuario)
 
+### [Prototipos individuales de la aplicación](Prototipos_individuales)
+
 ### [Lanzamiento de la iteración 2](Lanzamiento_iteración_2)
 
 
