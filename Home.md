@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 Bienvenido a la wiki del Equipo1  - MISW-4104
 
 ## Contenido
@@ -21,3 +22,6 @@ Bienvenido a la wiki del Equipo1  - MISW-4104
 =======
 Welcome to the 202110_Equipo3 wiki!
 >>>>>>> e5113b87f97dd7cda90acf37088e78ff842716eb
+=======
+Welcome to the 202110_Equipo4 wiki!
+>>>>>>> daefa675b982fe0882405886301562e0d9a2ef70
