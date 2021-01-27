@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Bienvenido a la wiki del Equipo1  - MISW-4104
 
 ## Contenido
@@ -17,3 +18,6 @@ Bienvenido a la wiki del Equipo1  - MISW-4104
 ### [Retrospectiva estrella de mar iteración 2](Retrospectiva_starfish)
 
 
+=======
+Welcome to the 202110_Equipo3 wiki!
+>>>>>>> e5113b87f97dd7cda90acf37088e78ff842716eb
