@@ -1,5 +1,3 @@
-Bienvenido a la wiki del proyecto
-
 ## Contenido
 
 ### [Lanzamiento de la iteración 1](Lanzamiento_iteración_1)
