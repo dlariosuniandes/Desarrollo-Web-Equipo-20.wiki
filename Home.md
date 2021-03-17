@@ -1,5 +1,3 @@
-Welcome to the 202112_Equipo_02 wiki!
-
 ## Contenido
 
 ### [Lanzamiento de la iteración 1](Lanzamiento_iteración_1)
