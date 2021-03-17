@@ -1,5 +1,3 @@
-## Contenido
-
 ### [Lanzamiento de la iteración 1](Lanzamiento_iteración_1)
 
 ### [Historias de usuario](Historias_de_usuario)
