@@ -1,4 +1,4 @@
-Bienvenido a la wiki del proyecto 202112_Equipo_31.wiki/reports/)
+Bienvenido a la wiki del proyecto 202112_Equipo_31.wiki)
 
 ## Contenido
 
