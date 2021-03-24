@@ -14,7 +14,7 @@
 ## Historias Usuario iteración 2
 
 | Id   | Nombre                         | Resumen                                                                                                            | Detalla | Revisa |
-| ---- | ------------------------------ | ------------------------------------------------------------------------------------------------------------------ | ------- | ------ | --- | --- | --- |
+| ---- | ------------------------------ | ------------------------------------------------------------------------------------------------------------------ | ------- | ------ |
 | HU09 | Crear un álbum                 | Como coleccionista quiero agregar un álbum al listado                                                              |         |        |
 | HU10 | Asociar tracks con un álbum    | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo                                    |         |        |
 | HU11 | Comentar un álbum              | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión                                          |         |        |
@@ -22,4 +22,4 @@
 | HU13 | Agregar álbum a coleccionista  | Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo                                    |         |        |
 | HU14 | Agregar músicos a una banda    | Como coleccionista quiero agregar músicos a una banda para actualizar su información                               |         |        |
 | HU15 | Crear premios                  | Como coleccionista quiero crear nuevos premios para poder asociarlos a los artistas                                |         |        |
-| HU16 | Agregar un premio a un artista | Como coleccionista quiero agregar un premio a un artista para actualizar su información                            |         |        |     |     |     |
+| HU16 | Agregar un premio a un artista | Como coleccionista quiero agregar un premio a un artista para actualizar su información                            |         |        |
