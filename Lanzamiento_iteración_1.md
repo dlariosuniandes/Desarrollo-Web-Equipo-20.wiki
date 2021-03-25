@@ -6,11 +6,11 @@
 
 ## Conformación
 
-| Apellidos | Nombres | email uniandes | Usuario github | ¿Líder? |
-| --------- | ------- | -------------- | -------------- | ------- |
-|           |         |                |                |         |
-|           |         |                |                |         |
-|           |         |                |                |         |
+| Apellidos | Nombres | Correo @uniandes | Usuario de GitHub | ¿Líder? |
+| --------- | ------- | ---------------- | ----------------- | ------- |
+|           |         |                  |                   |         |
+|           |         |                  |                   |         |
+|           |         |                  |                   |         |
 
 ## Reglas de funcionamiento
 
