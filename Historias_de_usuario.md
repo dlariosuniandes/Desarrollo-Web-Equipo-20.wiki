@@ -1,4 +1,4 @@
-## Historias Usuario iteración 1
+## Historias de usuario: iteración 1
 
 | Id           | Nombre                                              | Resumen                                                                                                      | Detalla | Revisa |
 | ------------ | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ------- | ------ |
@@ -11,7 +11,7 @@
 | HU07         | Consultar listado de premios                        | Como usuario visitante quiero consultar el listado de premios para seleccionar el que más me interese        |         |        |
 | HU08         | Consultar la información detallada de un premio     | Como usuario visitante quiero ver el detalle de un premio para ver a quién se ha otorgado                    |         |        |
 
-## Historias Usuario iteración 2
+## Historias de usuario: iteración 2
 
 | Id   | Nombre                         | Resumen                                                                                                            | Detalla | Revisa |
 | ---- | ------------------------------ | ------------------------------------------------------------------------------------------------------------------ | ------- | ------ |
