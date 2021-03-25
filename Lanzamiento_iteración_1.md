@@ -1,8 +1,8 @@
 ## Sobre el equipo
 
-| Nombre               |     |
-| -------------------- | --- |
-| Horario de reuniones |     |
+| Nombre | Horario de reuniones |
+| ------ | -------------------- |
+|        |                      |
 
 ## Conformación
 
