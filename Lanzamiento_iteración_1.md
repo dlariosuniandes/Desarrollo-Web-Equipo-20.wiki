@@ -1,13 +1,14 @@
-# Lanzamiento de la iteración 1
+## Sobre el equipo
 
-| Nombre del equipo    |     |
+| Nombre               |     |
 | -------------------- | --- |
 | Horario de reuniones |     |
 
-## Conformación del equipo
+## Conformación
 
 | Apellidos | Nombres | email uniandes | Usuario github | ¿Líder? |
 | --------- | ------- | -------------- | -------------- | ------- |
+|           |         |                |                |         |
 |           |         |                |                |         |
 |           |         |                |                |         |
 

@@ -32,7 +32,11 @@
 
 ### Retrospectiva integrante 2
 
-Repita el esquema anterior por cada integrante del equipo
+Repita el esquema anterior para el integrante 2 del equipo.
+
+### Retrospectiva integrante 3
+
+Repita el esquema anterior para el integrante 3 del equipo
 
 ### Retrospectiva consolidada
 
