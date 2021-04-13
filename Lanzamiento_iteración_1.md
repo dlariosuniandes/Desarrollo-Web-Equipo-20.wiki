@@ -22,3 +22,9 @@
 | R4    |Calidad de Trabajo|El estado de las tareas de cada integrante deberá tener seguimiento desde el tablero Kanban|
 | R5    |Puntualidad|Se deberá asistir a las reuniones con un retraso no mayor a 15 min|
 | R6    |Puntualidad|En caso de presentar un inconveniente para asistir avisar 1 día antes|
+
+## Comentarios 📋
+
+En general  las reglas definidas se encuentran bien acotadas para un correcto trabajo en equipo.
+
+Buen Trabajo!
