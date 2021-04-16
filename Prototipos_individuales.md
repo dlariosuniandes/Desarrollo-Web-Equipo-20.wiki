@@ -1,6 +1,8 @@
-### Prototipo de <<nombre integrante 1>>
+### Prototipo de Juan Carlos Nieto Z
 
-Incluir acá la imagen del prototipo de la página principal de la aplicación propuesto por el integrante 1.
+Imagen del prototipo de la página principal de la aplicación propuesto por Juan Carlos Nieto Zarate
+
+![Mockup Juan Carlos](images/MockupVinilos.png)
 
 ### Prototipo de <<nombre integrante 2>>
 
