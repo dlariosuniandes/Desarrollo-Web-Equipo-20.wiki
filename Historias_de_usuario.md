@@ -4,8 +4,8 @@
 | ------------ | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ------- | ------ |
 | [HU001](HU001) | Consultar catálogo de álbumes                       | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan       |         |        |
 | [HU002](HU002)         | Consultar la información detallada de un álbum      | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él                |         |        |
-| HU03         | Consultar el listado de músicos                     | Como usuario visitante quiero ver el listado de músicos para escoger los que más me interesan                |         |        |
-| HU04         | Consultar la información detallada de un músico     | Como usuario visitante quiero ver el detalle de un músico para ampliar la información sobre él               |         |        |
+| [HU003](HU003)         | Consultar el listado de músicos                     | Como usuario visitante quiero ver el listado de músicos para escoger los que más me interesan                |         |        |
+| [HU004](HU004)         | Consultar la información detallada de un músico     | Como usuario visitante quiero ver el detalle de un músico para ampliar la información sobre él               |         |        |
 | HU05         | Consultar listado de coleccionistas                 | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese |         |        |
 | HU06         | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales           |         |        |
 | HU07         | Consultar listado de premios                        | Como usuario visitante quiero consultar el listado de premios para seleccionar el que más me interese        |         |        |
