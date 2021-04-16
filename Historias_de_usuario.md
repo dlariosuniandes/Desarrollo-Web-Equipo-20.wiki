@@ -8,7 +8,7 @@
 | [HU004](HU004)         | Consultar la información detallada de un músico     | Como usuario visitante quiero ver el detalle de un músico para ampliar la información sobre él               |         |        |
 | [HU005](HU005)         | Consultar listado de coleccionistas                 | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese |         |        |
 | [HU006](HU006)         | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales           |         |        |
-| HU07         | Consultar listado de premios                        | Como usuario visitante quiero consultar el listado de premios para seleccionar el que más me interese        |         |        |
+| [HU007](HU007)        | Consultar listado de premios                        | Como usuario visitante quiero consultar el listado de premios para seleccionar el que más me interese        |         |        |
 | HU08         | Consultar la información detallada de un premio     | Como usuario visitante quiero ver el detalle de un premio para ver a quién se ha otorgado                    |         |        |
 
 ## Historias de usuario: iteración 2
