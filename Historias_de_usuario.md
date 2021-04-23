@@ -42,6 +42,3 @@ HU07
 
 HU08
  - Por favor realizar los mocks correspondientes donde se visualice el comportamiento descrito en los criterios de aceptación, ya que solo se aprecia la vista del modal pero no se puede comprobar el criterio [3], si el menú es acordeón debería tener algún ícono que invite a la acción.
-
-PROTOTIPO PÁGINA PRINCIPAL
-- No se visualiza enlace al prototipo consolidado.
