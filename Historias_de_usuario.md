@@ -2,14 +2,14 @@
 
 | Id           | Nombre                                              | Resumen                                                                                                      | Detalla | Revisa |
 | ------------ | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ------- | ------ |
-| [HU001](HU001) | Consultar catálogo de álbumes                       | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan       |         |        |
-| [HU002](HU002)         | Consultar la información detallada de un álbum      | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él                |         |        |
-| [HU003](HU003)         | Consultar el listado de músicos                     | Como usuario visitante quiero ver el listado de músicos para escoger los que más me interesan                |         |        |
-| [HU004](HU004)         | Consultar la información detallada de un músico     | Como usuario visitante quiero ver el detalle de un músico para ampliar la información sobre él               |         |        |
-| [HU005](HU005)         | Consultar listado de coleccionistas                 | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese |         |        |
-| [HU006](HU006)         | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales           |         |        |
-| [HU007](HU007)        | Consultar listado de premios                        | Como usuario visitante quiero consultar el listado de premios para seleccionar el que más me interese        |         |        |
-| [HU008](HU008)         | Consultar la información detallada de un premio     | Como usuario visitante quiero ver el detalle de un premio para ver a quién se ha otorgado                    |         |        |
+| [HU001](HU001) | Consultar catálogo de álbumes                       | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan       |     Edgar F. Luna Gélvez    | Juan Carlos Nieto  Zarate      |
+| [HU002](HU002)         | Consultar la información detallada de un álbum      | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él                |     Edgar F. Luna Gélvez    |    Juan Carlos Nieto  Zarate     |
+| [HU003](HU003)         | Consultar el listado de músicos                     | Como usuario visitante quiero ver el listado de músicos para escoger los que más me interesan                |    Daniel Alberto Larios Torres     |   Edgar F. Luna Gélvez     |
+| [HU004](HU004)         | Consultar la información detallada de un músico     | Como usuario visitante quiero ver el detalle de un músico para ampliar la información sobre él               |    Daniel Alberto Larios Torres     |    Edgar F. Luna Gélvez     |
+| [HU005](HU005)         | Consultar listado de coleccionistas                 | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese |    Juan Carlos Nieto  Zarate     |    Daniel Alberto Larios Torres     |
+| [HU006](HU006)         | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales           |    Juan Carlos Nieto  Zarate     |   Daniel Alberto Larios Torres      |
+| [HU007](HU007)        | Consultar listado de premios                        | Como usuario visitante quiero consultar el listado de premios para seleccionar el que más me interese        |    Edgar F. Luna Gélvez     |    Juan Carlos Nieto  Zarate    |
+| [HU008](HU008)         | Consultar la información detallada de un premio     | Como usuario visitante quiero ver el detalle de un premio para ver a quién se ha otorgado                    |     Edgar F. Luna Gélvez    |     Juan Carlos Nieto  Zarate   |
 
 ## Historias de usuario: iteración 2
 
