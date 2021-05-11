@@ -1,12 +1,106 @@
-### Reflexión Integrante 1
+### Reflexión Edgar Fabian Luna G
 
-<table><tbody><tr><td><strong>¿Qué debo dejar de hacer? (DROP)</strong>&nbsp;</td><td><strong>¿Por qué quiero dejar de hacerlo?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?</strong>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
+<table>
+    <tbody>
+        <tr>
+            <td><strong>¿Qué debo dejar de hacer? (DROP)</strong>&nbsp;</td>
+            <td><strong>¿Por qué quiero dejar de hacerlo?</strong>&nbsp;</td>
+            <td><strong>¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?</strong>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>Imponer ideas para soluciòn de un problema por encima de las de otros compañeros del equipo</td>
+            <td>Por que se sesga la posibilidad de accion con otras formas de pensar</td>
+            <td>Dejar un espacio de comunicaciòn para los compañeros y preguntar continuamente las opiniones frente a algun problema</td>
+        </tr>
+        <tr>
+            <td>No empezar a realizar HU sin haber pactado la estructuras de los modelos</td>
+            <td>por que algunos utilizamos estructura con getters y setters y otros estructura con atributos publicos</td>
+            <td>Comentar conjuntamente la cración de los modelos para asi replicarlos</td>
+        </tr>
+        <tr>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+        </tr>
+    </tbody>
+</table>
 
-<table><tbody><tr><td><strong>¿Qué debo empezar hacer? (ADD)</strong>&nbsp;</td><td><strong>¿Por qué debo empezar hacer esto?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?</strong>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
+<table>
+    <tbody>
+        <tr>
+            <td><strong>¿Qué debo empezar hacer? (ADD)</strong>&nbsp;</td>
+            <td><strong>¿Por qué debo empezar hacer esto?</strong>&nbsp;</td>
+            <td><strong>¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?</strong>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>Realizar mas UnitTest</td>
+            <td>Para tener un cubrimiento mayor de espacio de entradas y estados</td>
+            <td>Estructurar un listado compartido de posibles UnitTest antes de realizar codigo funcional</td>
+        </tr>
+        <tr>
+            <td>Realizar mas pruebas de integración</td>
+            <td>Para asegurar el correcto comportamiento de vista componente</td>
+            <td>Estructurar un listado compartido de posibles pruebas de integración</td>
+        </tr>
+        <tr>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+        </tr>
+    </tbody>
+</table>
 
-<table><tbody><tr><td><strong>¿Qué debo seguir haciendo? (KEEP)</strong>&nbsp;</td><td><strong>¿Por qué quiero seguir haciéndolo?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?</strong>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
+<table>
+    <tbody>
+        <tr>
+            <td><strong>¿Qué debo seguir haciendo? (KEEP)</strong>&nbsp;</td>
+            <td><strong>¿Por qué quiero seguir haciéndolo?<</strong>&nbsp;</td>
+            <td><strong>¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?</strong>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>Comunicacion continua asincrona</td>
+            <td>Por que nos permite conocer el estado de las cosas sin reuniones</td>
+            <td>Poner de mi parte preguntando el estado de las cosas</td>
+        </tr>
+        <tr>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+        </tr>
+    </tbody>
+</table>
 
-<table><tbody><tr><td><strong>¿Qué debo hacer mejor? (IMPROVE)</strong>&nbsp;</td><td><strong>¿Por qué debo hacer más de esto?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a hacer más de esto?</strong>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
+<table>
+    <tbody>
+        <tr>
+            <td><strong>¿Qué debo hacer mejor? (IMPROVE)</strong>&nbsp;</td>
+            <td><strong>¿Por qué debo hacer más de esto?</strong>&nbsp;</td>
+            <td><strong>¿Qué acciones o compromisos me ayudarían a hacer más de esto?</strong>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>Estructurar mi tiempo desde el inicio de la semana y no desde mitad de semana</td>
+            <td>Para no reunir todo el trabajo en ultimo momento</td>
+            <td>Tener Horarios para planear las cosas</td>
+        </tr>
+        <tr>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+        </tr>
+    </tbody>
+</table>
+
+
 
 
 ### Reflexión Daniel Alberto Larios Torres
