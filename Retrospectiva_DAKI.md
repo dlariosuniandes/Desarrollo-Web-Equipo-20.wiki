@@ -124,14 +124,14 @@
             <td><strong>¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?</strong>&nbsp;</td>
         </tr>
         <tr>
-            <td>Imponer ideas para soluciòn de un problema por encima de las de otros compañeros del equipo</td>
-            <td>Por que se sesga la posibilidad de accion con otras formas de pensar</td>
-            <td>Dejar un espacio de comunicaciòn para los compañeros y preguntar continuamente las opiniones frente a algun problema</td>
+            <td>Llegar un poco tarde a algunas reuniones planteadas</td>
+            <td>Por que afecto el tiempo y la programacion de los demas</td>
+            <td>Agendar con mas anticipacion las reuniones y replantear mis horarios</td>
         </tr>
         <tr>
-            <td>No empezar a realizar HU sin haber pactado la estructuras de los modelos</td>
-            <td>por que algunos utilizamos estructura con getters y setters y otros estructura con atributos publicos</td>
-            <td>Comentar conjuntamente la cración de los modelos para asi replicarlos</td>
+            <td>Empezar las lecturas requeridas tarde en la semana</td>
+            <td>por que se acorta el tiempo de preguntas y canales para resolver dudad</td>
+            <td>Distribuir mas espacios de estudio al inicio de la semana</td>
         </tr>
         <tr>
             <td>&nbsp;</td>
@@ -149,14 +149,14 @@
             <td><strong>¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?</strong>&nbsp;</td>
         </tr>
         <tr>
-            <td>Realizar mas UnitTest</td>
-            <td>Para tener un cubrimiento mayor de espacio de entradas y estados</td>
-            <td>Estructurar un listado compartido de posibles UnitTest antes de realizar codigo funcional</td>
+            <td>Realizar una revision adicional de Typescript</td>
+            <td>Para poder realizar mejoras en el codigo desarrollado</td>
+            <td>Repasar material adicional referente</td>
         </tr>
         <tr>
-            <td>Realizar mas pruebas de integración</td>
-            <td>Para asegurar el correcto comportamiento de vista componente</td>
-            <td>Estructurar un listado compartido de posibles pruebas de integración</td>
+            <td>Realizar mas pruebas en la proxima iteracion</td>
+            <td>Para garantizar el correcto desarrollo a la par de consolidad los conocimientos adquieridos</td>
+            <td>Realizar una mejor planeacion de las pruebas a inplementar</td>
         </tr>
         <tr>
             <td>&nbsp;</td>
@@ -176,7 +176,7 @@
         <tr>
             <td>Comunicacion continua asincrona</td>
             <td>Por que nos permite conocer el estado de las cosas sin reuniones</td>
-            <td>Poner de mi parte preguntando el estado de las cosas</td>
+            <td>Mantener informado a mis companeros sobre cualquier requerimiento</td>
         </tr>
         <tr>
             <td>&nbsp;</td>
@@ -199,9 +199,9 @@
             <td><strong>¿Qué acciones o compromisos me ayudarían a hacer más de esto?</strong>&nbsp;</td>
         </tr>
         <tr>
-            <td>Estructurar mi tiempo desde el inicio de la semana y no desde mitad de semana</td>
-            <td>Para no reunir todo el trabajo en ultimo momento</td>
-            <td>Tener Horarios para planear las cosas</td>
+            <td>Afianzar los conocimientos en boostrap</td>
+            <td>Para mejorar y optimizar los desarrollos</td>
+            <td>Revisar lo aprendido</td>
         </tr>
         <tr>
             <td>&nbsp;</td>
@@ -216,9 +216,7 @@
     </tbody>
 </table>
 
-...
 
-Incluya la reflexión del integrante 3 del equipo
 
 ### Acciones concretas para la siguiente iteración
 
