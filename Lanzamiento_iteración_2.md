@@ -23,7 +23,7 @@
 | R5    |Puntualidad|Se deberá asistir a las reuniones con un retraso no mayor a 15 min|
 | R6    |Puntualidad|En caso de presentar un inconveniente para asistir avisar 1 día antes|
 |Reglas de Iteración 2| Reglas de Iteración 2|
-|R7| Verificar el coverage previo a hacer merge con la rama master|
-|R8| Corregir durante la entrega posterior todos los errores de código marcados por Sonar|
-|R8| Incentivar el uso de ideas y soluciones diferentes a los retos de la aplicación aún si estos tienen su alcance fuera de los temas vistos en el curso|
-|R9| Tener una reunión rápida en la primera mitad de la semana para asignar trabajo y responsabilidades|
+|R7|Verificar Coverage| Verificar el coverage previo a hacer merge con la rama master|
+|R8| Uso del verificador de Código|Corregir durante la entrega posterior todos los errores de código marcados por Sonar|
+|R8| Proponer diferentes soluciones |Incentivar el uso de ideas y soluciones diferentes a los retos de la aplicación aún si estos tienen su alcance fuera de los temas vistos en el curso|
+|R9| Cambio en la estrategia de reuniones |Tener una reunión rápida en la primera mitad de la semana para asignar trabajo y responsabilidades|
