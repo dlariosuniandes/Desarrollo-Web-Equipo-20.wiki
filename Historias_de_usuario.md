@@ -19,7 +19,7 @@
 | HU10 | Asociar tracks con un álbum   | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo                                   |         |        |
 | HU11 | Comentar un álbum             | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión                                         |         |        |
 | HU12 | Agregar músicos favoritos     | Como coleccionista quiero agregar mis músicos favoritos para que los demás usuarios conozcan mis gustos musicales |         |        |
-| HU13 | Agregar álbum a coleccionista | Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo                                   |         |        |
+| [HU013](HU013) | Agregar álbum a coleccionista | Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo                                   |         |        |
 | HU14 | Agregar músicos a una banda   | Como coleccionista quiero agregar músicos a una banda para actualizar su información                              |         |        |
 | HU15 | Crear premios                 | Como coleccionista quiero crear nuevos premios para poder asociarlos a los músicos y a las bandas                 |         |        |
 | HU16 | Agregar un premio a una banda | Como coleccionista quiero agregar un premio a una banda para actualizar su información                            |         |        |
