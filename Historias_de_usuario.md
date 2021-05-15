@@ -23,7 +23,7 @@
 | HU14 | Agregar músicos a una banda   | Como coleccionista quiero agregar músicos a una banda para actualizar su información                              |         |        |
 | HU15 | Crear premios                 | Como coleccionista quiero crear nuevos premios para poder asociarlos a los músicos y a las bandas                 |         |        |
 | HU16 | Agregar un premio a una banda | Como coleccionista quiero agregar un premio a una banda para actualizar su información                            |         |        |
-
+| [HU017](HU017) | Crear un coleccionista                | Como usuario visitante quiero crear un coleccionista para interactuar con la plataforma                                                             |         |        |
 ## Comentarios 📋
 En general es un buen trabajo. Aspectos a tener en cuenta:  es una buena práctica en el mockup reflejar en que sección de la aplicación se encuentra el usuario. es necesario prestar atención a los detalles establecidos en los criterios de aceptación.
 
