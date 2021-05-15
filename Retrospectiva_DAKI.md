@@ -114,12 +114,109 @@
 <table><tbody><tr><td><strong>¿Qué debo hacer mejor? (IMPROVE)</strong>&nbsp;</td><td><strong>¿Por qué debo hacer más de esto?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a hacer más de esto?</strong>&nbsp;</td></tr><tr><td>Código en Typescript</td><td>Algunas veces he realizado soluciones con Typescript de las que no me siento convencido que sea la mejor forma de hacer uso de las capacidades de Typescript.</td><td>Consultar con compañeros dudas acerca del uso de †ypescript así como en sitios externos.</td></tr><tr><td>Código y patrones en Angular</td><td>Angular hacer uso de RxJS, que he oido que se trata de una herramienta poderosa y utiliza la programación reactiva como paradigma. En ciertas ocasiones me resulta confuso consumir los observables provistos por esta librería.</td><td>Consulta la documentación de RxJS y repasar teoría del as estructuras de datos que se utilizan en el DOM.</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
 
 
+### Reflexión Juan Carlos Nieto Zarate
 
-### Reflexión Integrante 3
+<table>
+    <tbody>
+        <tr>
+            <td><strong>¿Qué debo dejar de hacer? (DROP)</strong>&nbsp;</td>
+            <td><strong>¿Por qué quiero dejar de hacerlo?</strong>&nbsp;</td>
+            <td><strong>¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?</strong>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>Llegar un poco tarde a algunas reuniones planteadas</td>
+            <td>Por que afecto el tiempo y la programacion de los demas</td>
+            <td>Agendar con mas anticipacion las reuniones y replantear mis horarios</td>
+        </tr>
+        <tr>
+            <td>Empezar las lecturas requeridas tarde en la semana</td>
+            <td>por que se acorta el tiempo de preguntas y canales para resolver dudad</td>
+            <td>Distribuir mas espacios de estudio al inicio de la semana</td>
+        </tr>
+        <tr>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+        </tr>
+    </tbody>
+</table>
 
-...
+<table>
+    <tbody>
+        <tr>
+            <td><strong>¿Qué debo empezar hacer? (ADD)</strong>&nbsp;</td>
+            <td><strong>¿Por qué debo empezar hacer esto?</strong>&nbsp;</td>
+            <td><strong>¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?</strong>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>Realizar una revision adicional de Typescript</td>
+            <td>Para poder realizar mejoras en el codigo desarrollado</td>
+            <td>Repasar material adicional referente</td>
+        </tr>
+        <tr>
+            <td>Realizar mas pruebas en la proxima iteracion</td>
+            <td>Para garantizar el correcto desarrollo a la par de consolidad los conocimientos adquieridos</td>
+            <td>Realizar una mejor planeacion de las pruebas a inplementar</td>
+        </tr>
+        <tr>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+        </tr>
+    </tbody>
+</table>
 
-Incluya la reflexión del integrante 3 del equipo
+<table>
+    <tbody>
+        <tr>
+            <td><strong>¿Qué debo seguir haciendo? (KEEP)</strong>&nbsp;</td>
+            <td><strong>¿Por qué quiero seguir haciéndolo?<</strong>&nbsp;</td>
+            <td><strong>¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?</strong>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>Comunicacion continua asincrona</td>
+            <td>Por que nos permite conocer el estado de las cosas sin reuniones</td>
+            <td>Mantener informado a mis companeros sobre cualquier requerimiento</td>
+        </tr>
+        <tr>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+        </tr>
+    </tbody>
+</table>
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>¿Qué debo hacer mejor? (IMPROVE)</strong>&nbsp;</td>
+            <td><strong>¿Por qué debo hacer más de esto?</strong>&nbsp;</td>
+            <td><strong>¿Qué acciones o compromisos me ayudarían a hacer más de esto?</strong>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>Afianzar los conocimientos en boostrap</td>
+            <td>Para mejorar y optimizar los desarrollos</td>
+            <td>Revisar lo aprendido</td>
+        </tr>
+        <tr>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+        </tr>
+        <tr>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+        </tr>
+    </tbody>
+</table>
+
+
 
 ### Acciones concretas para la siguiente iteración
 
