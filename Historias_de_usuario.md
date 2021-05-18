@@ -16,7 +16,7 @@
 | Id   | Nombre                        | Resumen                                                                                                           | Detalla | Revisa |
 | ---- | ----------------------------- | ----------------------------------------------------------------------------------------------------------------- | ------- | ------ |
 | [HU009](HU009) | Crear un álbum                | Como coleccionista quiero agregar un álbum al listado                                                             |         |        |
-| HU10 | Asociar tracks con un álbum   | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo                                   |         |        |
+| [HU010](HU010) | Asociar tracks con un álbum   | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo                                   |         |        |
 | HU11 | Comentar un álbum             | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión                                         |         |        |
 | HU12 | Agregar músicos favoritos     | Como coleccionista quiero agregar mis músicos favoritos para que los demás usuarios conozcan mis gustos musicales |         |        |
 | [HU013](HU013) | Agregar álbum a coleccionista | Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo                                   |         |        |
