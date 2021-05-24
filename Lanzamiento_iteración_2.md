@@ -8,9 +8,9 @@
 
 | Apellidos | Nombres | Correo @uniandes | Usuario de GitHub | ¿Líder? |
 | --------- | ------- | ---------------- | ----------------- | ------- |
-|           |         |                  |                   |         |
-|           |         |                  |                   |         |
-|           |         |                  |                   |         |
+|Nieto Zarate|Juan Carlos|jc.nieto@uniandes.edu.co|jc-nieto|No         |
+|Luna Gélvez|Edgar Fabián|ef.luna442@uniandes.edu.co|ef.luna442|No|
+|Larios Torres|Daniel Alberto|d.larios@uniandes.edu.co|dlariosuniandes|Si|
 
 ## Reglas de funcionamiento
 
